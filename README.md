@@ -9,18 +9,27 @@ Features:
 
 Installation:
 1. Clone the repository:
-   git clone https://github.com/yourusername/ascii-video-player.git
-   cd ascii-video-player
 
-2. Install dependencies:
-   pip install opencv-python
+   ```sh
+   git clone https://github.com/SuryaVDOIT/assii_Video_Player.git
+   cd assii_Video_Player
+   ```
+
+2. Install the dependency:
+
+   ```sh
+   python -m pip install opencv-python
+   ```
 
 Usage:
-1. Place your video in the same folder or use a full path.
-2. Run the script:
-   python ascii_video.py
-   Example:
-   python ascii_video.py C:\Users\YourName\Videos\myvideo.mp4
+
+Run this command from the cloned directory to play a video in your current
+terminal. Replace `my video.mp4` with a relative or absolute path to your file.
+Keep the quotes if the path contains spaces.
+
+```sh
+python -c "from ascii_video import play_video; import sys; play_video(sys.argv[1])" "my video.mp4"
+```
 
 License:
 This project is licensed under the MIT License – feel free to use, share, and modify.
